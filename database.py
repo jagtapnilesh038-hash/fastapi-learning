@@ -1,7 +1,7 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 
-db_url = "postgresql://postgres:Nilesh%40118081@localhost:5432/telusko"
+db_url = "postgresql://postgres:YOUR_PASSWORD@localhost:5432/telusko"
 
 engine = create_engine(db_url)
 
